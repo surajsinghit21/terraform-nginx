@@ -10,3 +10,8 @@ variable "key_name" {
 variable "sg_id" {
   type = string
 }
+
+
+variable "subnetid" {
+  type = string
+}

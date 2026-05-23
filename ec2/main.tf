@@ -3,7 +3,7 @@ resource "aws_instance" "nginx_server" {
   instance_type          = var.instance_type
   #key_name               = var.key_name
   vpc_security_group_ids = [var.sg_id]
-
+  subnet_id = var.subnetid
   user_data = file("${path.module}/userdata.sh")
 
   tags = {

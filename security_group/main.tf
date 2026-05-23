@@ -1,7 +1,7 @@
 resource "aws_security_group" "nginx_sg" {
   name        = var.name
   description = "Allow SSH and HTTP"
-
+  vpc_id = var.vpcid
   ingress {
     description = "SSH"
 
