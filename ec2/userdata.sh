@@ -1,10 +1,10 @@
 #!/bin/bash
 
 # Update server
-yum update -y
+sudo apt-get update
 
 # Install nginx
-amazon-linux-extras install nginx1 -y
+sudo apt-get install nginx
 
 # Start nginx
 systemctl start nginx
