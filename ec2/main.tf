@@ -5,6 +5,7 @@ resource "aws_instance" "nginx_server" {
   vpc_security_group_ids = [var.sg_id]
   subnet_id = var.subnetid
   user_data = file("${path.module}/userdata.sh")
+  associate_public_ip_address = true
 
   tags = {
     Name = "nginx-server"
